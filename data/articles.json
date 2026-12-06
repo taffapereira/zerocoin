@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "articles": [
+    {
+      "date": "2026-12-06",
+      "date_br": "06/12/2026",
+      "slug": "superavit-comercial-do-brasil-cresce-33-impulsionado-pelo",
+      "category": "Brasil no Mundo",
+      "kicker": "REUTERS • BRASIL NO MUNDO",
+      "title": "Superávit comercial do Brasil cresce 33% impulsionado pelo petróleo",
+      "subtitle": "Dados divulgados pela Reuters mostram que a alta nos preços do petróleo impulsionou as exportações e fortaleceu o superávit comercial brasileiro.",
+      "url": "materias/2026-12-06-superavit-comercial-do-brasil-cresce-33-impulsionado-pelo/",
+      "cover_image": "media/2026-12-06/og_cover.jpg"
+    },
     {
       "date": "2026-12-05",
       "date_br": "05/12/2026",
