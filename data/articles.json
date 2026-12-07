@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "articles": [
+    {
+      "date": "2026-12-07",
+      "date_br": "07/12/2026",
+      "slug": "bitcoin-recupera-us-48-mil-apos-laboratorios-de-ia-acalmar",
+      "category": "Cripto & Tech",
+      "kicker": "CRIPTO & TECH",
+      "title": "Bitcoin recupera US$ 48 mil após laboratórios de IA acalmarem pânico",
+      "subtitle": "Cotação reage e volta a subir depois que gigantes da inteligência artificial descartaram ameaça imediata à criptografia.",
+      "url": "materias/2026-12-07-bitcoin-recupera-us-48-mil-apos-laboratorios-de-ia-acalmar/",
+      "cover_image": "media/2026-12-07/og_cover.jpg"
+    },
     {
       "date": "2026-12-06",
       "date_br": "06/12/2026",
