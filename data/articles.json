@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "articles": [
+    {
+      "date": "2026-12-09",
+      "date_br": "09/12/2026",
+      "slug": "novo-pacote-fiscal-do-governo-de-dezessete-bilhoes-de-dola",
+      "category": "Brasil & Economia",
+      "kicker": "BRASIL & ECONOMIA",
+      "title": "Novo pacote fiscal do governo de dezessete bilhões de dólares testa confiança do mercado",
+      "subtitle": "Medidas anunciadas pelo governo federal entram em avaliação por investidores enquanto o cenário macroeconômico global monitora decisões de juros.",
+      "url": "materias/2026-12-09-novo-pacote-fiscal-do-governo-de-dezessete-bilhoes-de-dola/",
+      "cover_image": "media/2026-12-09/og_cover.jpg"
+    },
     {
       "date": "2026-12-08",
       "date_br": "08/12/2026",
