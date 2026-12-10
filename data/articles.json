@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "articles": [
+    {
+      "date": "2026-12-10",
+      "date_br": "10/12/2026",
+      "slug": "fed-eleva-juros-em-vinte-e-cinco-pontos-base-enquanto-bitc",
+      "category": "Cripto & Tech",
+      "kicker": "CRIPTO & TECH",
+      "title": "Fed eleva juros em vinte e cinco pontos base enquanto Bitcoin opera acima de cinquenta mil dólares",
+      "subtitle": "Banco central americano aperta condições financeiras na reunião final do ano, gerando volatilidade nos mercados globais de ativos digitais.",
+      "url": "materias/2026-12-10-fed-eleva-juros-em-vinte-e-cinco-pontos-base-enquanto-bitc/",
+      "cover_image": "media/2026-12-10/og_cover.jpg"
+    },
     {
       "date": "2026-12-09",
       "date_br": "09/12/2026",
