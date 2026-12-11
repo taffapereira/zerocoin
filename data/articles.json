@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "articles": [
+    {
+      "date": "2026-12-11",
+      "date_br": "11/12/2026",
+      "slug": "bitcoin-recua-abaixo-de-quarenta-e-sete-mil-dolares-apos-a",
+      "category": "Cripto & Tech",
+      "kicker": "CRIPTO & TECH",
+      "title": "Bitcoin recua abaixo de quarenta e sete mil dólares após alta de juros do Fed",
+      "subtitle": "Decisão do banco central americano de elevar taxas pressiona ativos de risco e impacta o mercado global de criptoativos.",
+      "url": "materias/2026-12-11-bitcoin-recua-abaixo-de-quarenta-e-sete-mil-dolares-apos-a/",
+      "cover_image": "media/2026-12-11/og_cover.jpg"
+    },
     {
       "date": "2026-12-10",
       "date_br": "10/12/2026",
