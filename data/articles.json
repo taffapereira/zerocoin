@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "articles": [
+    {
+      "date": "2026-12-12",
+      "date_br": "12/12/2026",
+      "slug": "dolar-recua-para-r-5-75-mas-acumula-alta-semanal",
+      "category": "Brasil & Economia",
+      "kicker": "BRASIL & ECONOMIA",
+      "title": "Dólar recua para R$ 5,75 mas acumula alta semanal",
+      "subtitle": "Moeda americana recua no exterior e repercute aprovação de pacote fiscal, enquanto petróleo despenca no mercado global.",
+      "url": "materias/2026-12-12-dolar-recua-para-r-5-75-mas-acumula-alta-semanal/",
+      "cover_image": "media/2026-12-12/og_cover.jpg"
+    },
     {
       "date": "2026-12-11",
       "date_br": "11/12/2026",
