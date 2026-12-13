@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "articles": [
+    {
+      "date": "2026-12-13",
+      "date_br": "13/12/2026",
+      "slug": "investidores-aportam-us-769-milhoes-em-etf-de-bitcoin-ante",
+      "category": "Cripto & Tech",
+      "kicker": "CRIPTO & MERCADO",
+      "title": "Investidores aportam US$ 769 milhões em ETF de Bitcoin antes de alta de juros",
+      "subtitle": "Dados mostram fluxo expressivo para o fundo da Fidelity, mesmo com a decisão do Fed de elevar as taxas em 25 pontos base.",
+      "url": "materias/2026-12-13-investidores-aportam-us-769-milhoes-em-etf-de-bitcoin-ante/",
+      "cover_image": "media/2026-12-13/og_cover.jpg"
+    },
     {
       "date": "2026-12-12",
       "date_br": "12/12/2026",
