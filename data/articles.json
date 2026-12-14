@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "articles": [
+    {
+      "date": "2026-12-14",
+      "date_br": "14/12/2026",
+      "slug": "tokens-quanticos-superam-alta-do-fed-mas-ganhos-comecam-a",
+      "category": "Cripto & Tech",
+      "kicker": "Cripto & Tech",
+      "title": "Tokens quânticos superam alta do Fed, mas ganhos começam a recuar",
+      "subtitle": "Mercado registra volatilidade enquanto investidores avaliam impactos de juros e desafios tecnológicos recentes.",
+      "url": "materias/2026-12-14-tokens-quanticos-superam-alta-do-fed-mas-ganhos-comecam-a/",
+      "cover_image": "media/2026-12-14/og_cover.jpg"
+    },
     {
       "date": "2026-12-13",
       "date_br": "13/12/2026",
