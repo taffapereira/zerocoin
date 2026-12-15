@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "articles": [
+    {
+      "date": "2026-12-15",
+      "date_br": "15/12/2026",
+      "slug": "comercio-mundial-de-minerais-criticos-dispara-61-e-movimen",
+      "category": "Minerais & Energia",
+      "kicker": "Minerais & Energia",
+      "title": "Comércio mundial de minerais críticos dispara 61% e movimenta o mercado global",
+      "subtitle": "Relatório da ONU mostra avanço expressivo impulsionado pela demanda por baterias, energia eólica e inteligência artificial.",
+      "url": "materias/2026-12-15-comercio-mundial-de-minerais-criticos-dispara-61-e-movimen/",
+      "cover_image": "media/2026-12-15/og_cover.jpg"
+    },
     {
       "date": "2026-12-14",
       "date_br": "14/12/2026",
