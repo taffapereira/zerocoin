@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-18",
   "articles": [
+    {
+      "date": "2026-12-18",
+      "date_br": "18/12/2026",
+      "slug": "bitcoin-sobe-quatro-virgula-cinco-por-cento-apos-avanco-em",
+      "category": "Cripto & Tech",
+      "kicker": "CRIPTO & TECH",
+      "title": "Bitcoin sobe 4,5% após avanço em DeFi na SEC",
+      "subtitle": "O mercado cripto reagiu positivamente a novas diretrizes regulatórias nos Estados Unidos, enquanto o Ethereum registrou alta expressiva.",
+      "url": "materias/2026-12-18-bitcoin-sobe-quatro-virgula-cinco-por-cento-apos-avanco-em/",
+      "cover_image": "media/2026-12-18/og_cover.jpg"
+    },
     {
       "date": "2026-12-16",
       "date_br": "16/12/2026",
