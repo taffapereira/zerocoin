@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "articles": [
+    {
+      "date": "2026-12-19",
+      "date_br": "19/12/2026",
+      "slug": "bitcoin-recua-60-do-topo-e-perde-us-400-bilhoes-em-valor-d",
+      "category": "Cripto & Tech",
+      "kicker": "CRIPTO & TECH",
+      "title": "Bitcoin recua 60% do topo e perde US$ 400 bilhões em valor de mercado",
+      "subtitle": "Dados divulgados pelo NDTV Profit mostram forte pressão vendedora e volatilidade extrema no mercado cripto global.",
+      "url": "materias/2026-12-19-bitcoin-recua-60-do-topo-e-perde-us-400-bilhoes-em-valor-d/",
+      "cover_image": "media/2026-12-19/og_cover.jpg"
+    },
     {
       "date": "2026-12-18",
       "date_br": "18/12/2026",
