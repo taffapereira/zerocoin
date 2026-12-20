@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "articles": [
+    {
+      "date": "2026-12-20",
+      "date_br": "20/12/2026",
+      "slug": "data-centers-no-brasil-enfrentam-us-15-bilhoes-em-perdas-p",
+      "category": "Brasil no Mundo",
+      "kicker": "BRASIL NO MUNDO",
+      "title": "Data centers no Brasil enfrentam US$ 15 bilhões em perdas por atrasos",
+      "subtitle": "Dados divulgados pela Reuters apontam que entraves em incentivos fiscais travam aportes bilionários e geram alerta no setor tecnológico.",
+      "url": "materias/2026-12-20-data-centers-no-brasil-enfrentam-us-15-bilhoes-em-perdas-p/",
+      "cover_image": "media/2026-12-20/og_cover.jpg"
+    },
     {
       "date": "2026-12-19",
       "date_br": "19/12/2026",
