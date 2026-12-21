@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "articles": [
+    {
+      "date": "2026-12-21",
+      "date_br": "21/12/2026",
+      "slug": "china-lidera-corrida-verde-enquanto-eua-ficam-para-tras-no",
+      "category": "Brasil & Economia",
+      "kicker": "MINERAIS & ENERGIA",
+      "title": "China lidera corrida verde enquanto EUA ficam para trás no comércio global",
+      "subtitle": "Análise da Bloomberg mostra avanço chinês no boom do comércio verde rejeitado pelos Estados Unidos, reconfigurando rotas energéticas mundiais.",
+      "url": "materias/2026-12-21-china-lidera-corrida-verde-enquanto-eua-ficam-para-tras-no/",
+      "cover_image": "media/2026-12-21/og_cover.jpg"
+    },
     {
       "date": "2026-12-20",
       "date_br": "20/12/2026",
