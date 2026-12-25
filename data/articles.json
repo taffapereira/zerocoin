@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "articles": [
+    {
+      "date": "2026-12-25",
+      "date_br": "25/12/2026",
+      "slug": "zec-sobe-15-e-lidera-mercado-cripto-impulsionado-por-alta",
+      "category": "Cripto & Tech",
+      "kicker": "CRIPTO & TECH",
+      "title": "ZEC sobe 15% e lidera mercado cripto impulsionado por alta de fim de ano",
+      "subtitle": "Movimento de alta é impulsionado por cobertura de posições vendidas enquanto o Bitcoin opera cotado a US$ 50.000 e o dólar comercializa a R$ 5,65.",
+      "url": "materias/2026-12-25-zec-sobe-15-e-lidera-mercado-cripto-impulsionado-por-alta/",
+      "cover_image": "media/2026-12-25/og_cover.jpg"
+    },
     {
       "date": "2026-12-24",
       "date_br": "24/12/2026",
