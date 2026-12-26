@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "articles": [
+    {
+      "date": "2026-12-26",
+      "date_br": "26/12/2026",
+      "slug": "arthur-hayes-alerta-que-falhas-em-inteligencia-artificial",
+      "category": "Cripto & Tech",
+      "kicker": "CRIPTO & TECH",
+      "title": "Arthur Hayes alerta que falhas em inteligência artificial podem derrubar Bitcoin",
+      "subtitle": "Declaração de executivo aponta riscos severos para o mercado de criptoativos caso o setor tecnológico global enfrente retrocessos.",
+      "url": "materias/2026-12-26-arthur-hayes-alerta-que-falhas-em-inteligencia-artificial/",
+      "cover_image": "media/2026-12-26/og_cover.jpg"
+    },
     {
       "date": "2026-12-25",
       "date_br": "25/12/2026",
