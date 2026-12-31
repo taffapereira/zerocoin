@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-31",
   "articles": [
+    {
+      "date": "2026-12-31",
+      "date_br": "31/12/2026",
+      "slug": "perdas-globais-com-golpes-e-invasoes-cripto-triplicam-e-ch",
+      "category": "Cripto & Tech",
+      "kicker": "CRIPTO & TECH",
+      "title": "Perdas globais com golpes e invasões cripto triplicam e chegam a 10 bilhões de dólares",
+      "subtitle": "Dados divulgados pela CNBC mostram que o total roubado disparou para um patamar recorde em 2026, acendendo o alerta de segurança no mercado.",
+      "url": "materias/2026-12-31-perdas-globais-com-golpes-e-invasoes-cripto-triplicam-e-ch/",
+      "cover_image": "media/2026-12-31/og_cover.jpg"
+    },
     {
       "date": "2026-12-29",
       "date_br": "29/12/2026",
