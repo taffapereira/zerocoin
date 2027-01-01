@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "articles": [
+    {
+      "date": "2027-01-01",
+      "date_br": "01/01/2027",
+      "slug": "bitcoin-pode-atingir-us-99-mil-em-2027-com-alivio-no-fed-e",
+      "category": "Cripto & Tech",
+      "kicker": "CRIPTO & TECH",
+      "title": "Bitcoin pode atingir US$ 99 mil em 2027 com alívio no Fed e riscos quânticos, aponta CryptoQuant",
+      "subtitle": "Relatório recente da CryptoQuant aponta que a criptomoeda poderá alcançar novos patamares caso o cenário macroeconômico e tecnológico permaneça favorável.",
+      "url": "materias/2027-01-01-bitcoin-pode-atingir-us-99-mil-em-2027-com-alivio-no-fed-e/",
+      "cover_image": "media/2027-01-01/og_cover.jpg"
+    },
     {
       "date": "2026-12-31",
       "date_br": "31/12/2026",
