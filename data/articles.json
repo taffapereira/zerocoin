@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "articles": [
+    {
+      "date": "2027-01-02",
+      "date_br": "02/01/2027",
+      "slug": "bitcoin-inicia-2027-com-queda-de-5-e-alerta-de-analistas",
+      "category": "Cripto & Tech",
+      "kicker": "CRIPTO & TECH",
+      "title": "Bitcoin inicia 2027 com queda de 5% e alerta de analistas",
+      "subtitle": "O início de ano negativo para o Bitcoin reacende debates sobre a volatilidade e o futuro do mercado cripto em 2027.",
+      "url": "materias/2027-01-02-bitcoin-inicia-2027-com-queda-de-5-e-alerta-de-analistas/",
+      "cover_image": "media/2027-01-02/og_cover.jpg"
+    },
     {
       "date": "2027-01-01",
       "date_br": "01/01/2027",
